@@ -1,0 +1,11 @@
+-------- SALARY SLIP --------
+Employee ID: 105
+Name       : Bitu kumar
+Department : IT
+Month-Year : Jan-2025
+------------------------------
+Basic Salary: 500000.0
+PF (12%): 60000.0
+Tax (10%): 50000.0
+Net Salary: 390000.0
+------------------------------

@@ -1,0 +1,2 @@
+101,Rahul kumar,Math,600000.0
+105,Bitu kumar,IT,500000.0
